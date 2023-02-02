@@ -39,7 +39,7 @@
 - ioctl
 - getenv
 
-# ncurese
+# ncurses
 - tcsetattr
 - tcgetattr
 - tgetent
