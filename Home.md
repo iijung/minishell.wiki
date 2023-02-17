@@ -3,3 +3,4 @@
 
 # Reference
 - [GNU Bash manual](https://www.gnu.org/savannah-checkouts/gnu/bash/manual)
+- [GNU coreutils](https://www.maizure.org/projects/decoded-gnu-coreutils/)
